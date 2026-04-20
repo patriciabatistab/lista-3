@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/AnimalAB (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/AnimalAB (snapshot).java" />
+              <option name="originalContent" value="package org.example;&#10;&#10;import java.time.LocalTime;&#10;&#10;public abstract class AnimalAB implements AnimalIF {&#10;    private String nome;&#10;    private String tipoAnimal;&#10;    private int idade;&#10;    private String habitat;&#10;    private int qtdComidaIngerida;&#10;    private double qtdCaminhoPercorrido;&#10;    private LocalTime qtdHorasDormidas;&#10;&#10;    public abstract void comer();&#10;&#10;    public abstract void moverSe();&#10;&#10;    public abstract void dormir();&#10;&#10;}&#10;" />
+              <option name="updatedContent" value="package org.example;&#10;&#10;public abstract class AnimalAB implements AnimalIF {&#10;    private String nome;&#10;    private String tipoAnimal;&#10;    private int idade;&#10;    private String habitat;&#10;    private int qtdComidaIngerida;&#10;    private double qtdCaminhoPercorrido;&#10;    private int qtdHorasDormidas;&#10;    private double altura;&#10;    private double peso;&#10;&#10;    public AnimalAB(String nome, String tipoAnimal, int idade, String habitat, double altura, double peso) {&#10;        this.nome = nome;&#10;        this.tipoAnimal = tipoAnimal;&#10;        this.idade = idade;&#10;        this.habitat = habitat;&#10;        this.altura = altura;&#10;        this.peso = peso;&#10;        this.qtdComidaIngerida = 0;&#10;        this.qtdCaminhoPercorrido = 0.0;&#10;        this.qtdHorasDormidas = 0;&#10;    }&#10;&#10;    // Getters if needed&#10;    public String getNome() { return nome; }&#10;    public String getTipoAnimal() { return tipoAnimal; }&#10;    public int getIdade() { return idade; }&#10;    public String getHabitat() { return habitat; }&#10;    public int getQtdComidaIngerida() { return qtdComidaIngerida; }&#10;    public double getQtdCaminhoPercorrido() { return qtdCaminhoPercorrido; }&#10;    public int getQtdHorasDormidas() { return qtdHorasDormidas; }&#10;    public double getAltura() { return altura; }&#10;    public double getPeso() { return peso; }&#10;&#10;    public abstract void comer();&#10;&#10;    public abstract void moverSe();&#10;&#10;    public abstract void dormir();&#10;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="/AnimalMarinhoAB (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/AnimalMarinhoAB (snapshot).java" />
+              <option name="originalContent" value="package org.example;&#10;&#10;public abstract class AnimalMarinhoAB extends AnimalAB {&#10;&#10;    @Override&#10;    public void comer() {&#10;&#10;    }&#10;&#10;    @Override&#10;    public void moverSe() {&#10;&#10;    }&#10;&#10;    @Override&#10;    public void dormir() {&#10;&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package org.example;&#10;&#10;public abstract class AnimalMarinhoAB extends AnimalAB {&#10;&#10;    public AnimalMarinhoAB(String nome, String tipoAnimal, int idade, String habitat, double altura, double peso) {&#10;        super(nome, tipoAnimal, idade, habitat, altura, peso);&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="/AnimalVoadorAB (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/AnimalVoadorAB (snapshot).java" />
+              <option name="originalContent" value="package org.example;&#10;&#10;public class AnimalVoadorAB extends AnimalAB {&#10;    private int quantidadeAssas;&#10;    private double envergaduraAssa;&#10;&#10;    @Override&#10;    public void comer() {&#10;&#10;    }&#10;&#10;    @Override&#10;    public void moverSe() {&#10;&#10;    }&#10;&#10;    @Override&#10;    public void dormir() {&#10;&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package org.example;&#10;&#10;public abstract class AnimalVoadorAB extends AnimalAB {&#10;    private int quantidadeAssas;&#10;    private double envergaduraAssa;&#10;&#10;    public AnimalVoadorAB(String nome, String tipoAnimal, int idade, String habitat, double altura, double peso, int quantidadeAssas, double envergaduraAssa) {&#10;        super(nome, tipoAnimal, idade, habitat, altura, peso);&#10;        this.quantidadeAssas = quantidadeAssas;&#10;        this.envergaduraAssa = envergaduraAssa;&#10;    }&#10;&#10;    public int getQuantidadeAssas() { return quantidadeAssas; }&#10;    public double getEnvergaduraAssa() { return envergaduraAssa; }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
